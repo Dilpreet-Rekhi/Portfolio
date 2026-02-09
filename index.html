@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Dilpreet Singh Rekhi - Computer Science Student | Full Stack Developer | Competitive Programmer">
+    <meta name="keywords" content="portfolio, developer, computer science, full stack, competitive programming">
+    <meta name="author" content="Dilpreet Singh Rekhi">
+    <title>Dilpreet Singh Rekhi | Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Particle Background -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section - Introduction & Summary -->
+    <section id="hero">
+        <div class="hero-content">
+            <p class="hero-subtitle">Hello, I'm</p>
+            <h1 class="hero-title">Dilpreet Singh Rekhi</h1>
+            <div class="typing-text" id="typingText"></div>
+            <p class="hero-description">
+                Computer Science Engineering student at Lovely Professional University with a passion for
+                building innovative solutions. Experienced in full-stack development
+                and creating impactful projects using modern technologies.
+            </p>
+            <div class="cta-buttons">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                <a href="resume.html" class="btn btn-secondary" target="_blank">View Resume</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Passionate Developer & Problem Solver</h3>
+                    <p>
+                        I'm a Computer Science Engineering student at Lovely Professional University,
+                        currently in my third year. My journey in technology has been driven by curiosity
+                        and a desire to create meaningful solutions that make a difference.
+                    </p>
+                    <p>
+                        With expertise in full-stack development, I've worked on projects ranging from
+                        bilingual translation systems to automated deadlock detection tools. I'm proficient
+                        in multiple programming languages including C, C++, Java, Python, and JavaScript,
+                        along with modern frameworks like React.js, Node.js, and Express.js.
+                    </p>
+                    <p>
+                        Beyond coding, I'm passionate about continuous learning, having completed certifications
+                        in Cloud Computing, Design Thinking, and Computer Communications. I believe in combining
+                        technical skills with creative problem-solving to build innovative solutions.
+                    </p>
+
+                    <div class="about-stats">
+                        <div class="stat-card">
+                            <div class="stat-number">10+</div>
+                            <div class="stat-label">Projects Completed</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">5+</div>
+                            <div class="stat-label">Technologies</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">3+</div>
+                            <div class="stat-label">Certifications</div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="about-image">
+                    <div class="profile-card">
+                        <h3 style="margin-bottom: 1.5rem; color: var(--text-primary);">Education</h3>
+
+                        <div class="education-item">
+                            <h4>Lovely Professional University</h4>
+                            <p class="degree">Bachelor of Technology - Computer Science and Engineering</p>
+                            <p class="date">Aug 2023 – Present | Phagwara, Punjab</p>
+                            <!-- <p style="color: var(--text-secondary); margin-top: 0.5rem;">Intermediate Percentage: 98% -->
+                            </p>
+                        </div>
+
+                        <div class="education-item">
+                            <h4>Delhi Public School, Azad Nagar, Kanpur</h4>
+                            <p class="degree">Intermediate</p>
+                            <p class="date">Mar 2021 – May 2022 | Kanpur Uttar Pradesh</p>
+                            <p style="color: var(--text-secondary); margin-top: 0.5rem;">Percentage: 95%</p>
+                        </div>
+
+                        <div class="education-item">
+                            <h4>Delhi Public School, Azad Nagar, Kanpur</h4>
+                            <p class="degree">Matriculation</p>
+                            <p class="date">Mar 2019 – May 2020 | Kanpur Uttar Pradesh</p>
+                            <p style="color: var(--text-secondary); margin-top: 0.5rem;">Percentage: 89%</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills & Technologies Section -->
+    <section id="skills">
+        <div class="container">
+            <h2 class="section-title">Skills & Technologies</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Programming Languages</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">C</span>
+                        <span class="skill-tag">C++</span>
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">HTML</span>
+                        <span class="skill-tag">JavaScript</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Frameworks & Libraries</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Tailwind CSS</span>
+                        <span class="skill-tag">Express.js</span>
+                        <span class="skill-tag">React.js</span>
+                        <span class="skill-tag">Node.js</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Tools & Platforms</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">MongoDB</span>
+                        <span class="skill-tag">Docker</span>
+                        <span class="skill-tag">Postman</span>
+                        <span class="skill-tag">MySQL</span>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Soft Skills</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Problem-Solving</span>
+                        <span class="skill-tag">Team Player</span>
+                        <span class="skill-tag">Project Management</span>
+                        <span class="skill-tag">Adaptability</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">🌐</div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <div>
+                                <h3 class="project-title">English-To-Hindi Translation System</h3>
+                            </div>
+                            <span class="project-date">Oct 2025</span>
+                        </div>
+                        <p class="project-description">
+                            Provided PDF export capability for official documentation translation.
+                            Implemented a bilingual Hindi-English translator interface with domain-specific
+                            translation capabilities. Developed domain-aware translation logic for General,
+                            Educational, and Technical contexts. Assembled a crop and weather recommendation
+                            web solution integrating APIs for live data updates.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">Express</span>
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Dilpreet-Rekhi" class="project-link">→ View on GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">⚙️
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <div>
+                                <h3 class="project-title">Automated Deadlock Detection Tool</h3>
+                            </div>
+                            <span class="project-date">Apr 2025</span>
+                        </div>
+                        <p class="project-description">
+                            Developed a web-based tool to detect deadlocks using dynamic matrices for Allocation,
+                            Request, and Available resources. Implemented Banker's Algorithm and RAG logic to
+                            identify safe and unsafe states. Added a Python backend module using an OOP-based
+                            DeadlockDetector class for result validation. Provided visual indicators and safe
+                            sequence generation for system analysis.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Python</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Dilpreet-Rekhi" class="project-link">→ View on GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">💻
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <div>
+                                <h3 class="project-title">More Projects Coming Soon</h3>
+                            </div>
+                        </div>
+                        <p class="project-description">
+                            Currently working on exciting new projects involving machine learning,
+                            cloud computing, and web development. Stay tuned for updates!
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications & Courses Section -->
+    <section id="certifications">
+        <div class="container">
+            <h2 class="section-title">Certifications & Courses</h2>
+            <div class="certifications-grid">
+                <a href="https://archive.nptel.ac.in/content/noc/NOC25/SEM2/Ecertificates/106/noc25-cs107/Course/NPTEL25CS107S135870029110797483.pdf"
+                    target="_blank" style="text-decoration: none; color: inherit;">
+                    <div class="certification-card">
+                        <div class="certification-icon">🏆</div>
+                        <div class="certification-header">
+                            <div>
+                                <h3 class="certification-title">Cloud Computing</h3>
+                                <p class="certification-issuer">NPTEL</p>
+                                <p class="certification-date">Nov 2025</p>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="https://www.coursera.org/account/accomplishments/specialization/RX2IM5EV262G" target="_blank"
+                    style="text-decoration: none; color: inherit;">
+                    <div class="certification-card">
+                        <div class="certification-icon">🎓</div>
+                        <div class="certification-header">
+                            <div>
+                                <h3 class="certification-title">Computer Communications</h3>
+                                <p class="certification-issuer">Coursera</p>
+                                <p class="certification-date">Sep 2025</p>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+
+
+
+                <a href="https://www.coursera.org/account/accomplishments/verify/ZMXSTKTZXJA2" target="_blank"
+                    style="text-decoration: none; color: inherit;">
+                    <div class="certification-card">
+                        <div class="certification-icon">🌐</div>
+                        <div class="certification-header">
+                            <div>
+                                <h3 class="certification-title">The Bits and Bytes of Computer Networking</h3>
+                                <p class="certification-issuer">Coursera</p>
+                                <p class="certification-date">Apr 2024</p>
+                            </div>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's Connect!</h3>
+                    <p>
+                        I'm always open to discussing new projects, creative ideas, or opportunities
+                        to be part of your vision. Feel free to reach out!
+                    </p>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">📧</div>
+                            <div>
+                                <strong>Email</strong><br>
+                                <a href="mailto:sabeerrekhi@gmail.com"
+                                    style="color: var(--text-secondary); text-decoration: none;">sabeerrekhi@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">📱</div>
+                            <div>
+                                <strong>Mobile</strong><br>
+                                <span>+91 9918927011</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">🔗</div>
+                            <div>
+                                <strong>LinkedIn</strong><br>
+                                <a href="https://www.linkedin.com/in/dilpreet-rekhi/" target="_blank"
+                                    style="color: var(--text-secondary); text-decoration: none;">linkedin.com/in/dilpreet-rekhi</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">💻</div>
+                            <div>
+                                <strong>GitHub</strong><br>
+                                <a href="https://github.com/Dilpreet-Rekhi" target="_blank"
+                                    style="color: var(--text-secondary); text-decoration: none;">github.com/Dilpreet-Rekhi</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/dilpreet-rekhi/" class="social-link" target="_blank"
+                            title="LinkedIn">in</a>
+                        <a href="https://github.com/Dilpreet-Rekhi" class="social-link" target="_blank"
+                            title="GitHub">gh</a>
+                        <a href="mailto:sabeerrekhi@gmail.com" class="social-link" title="Email">@</a>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" name="message" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer
+        style="background: var(--bg-secondary); padding: 2rem; text-align: center; border-top: 1px solid rgba(255, 255, 255, 0.1);">
+        <p style="color: var(--text-muted);">© 2026 Dilpreet Singh Rekhi. All rights reserved.</p>
+        <p style="color: var(--text-muted); margin-top: 0.5rem; font-size: 0.9rem;">Built with passion and modern web
+            technologies</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
